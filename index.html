@@ -1,11 +1,128 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canlı Oyun Haber Platformu</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<header>
+  <div class="wrap">
+    <div class="logo">Canlı Oyun Haber Platformu<small>Türkiye'nin oyun haberi yapmayan 1 numaralı oyun haber platformu</small></div>
+    <nav>
+      <a href="#canli">Canlı</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#oyunlar">Oyunlar</a>
+      <a href="#inceleme">İnceleme</a>
+      <a href="#kunye">Künye</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- CANLI -->
+  <section id="canli">
+    <div class="live">
+      <div class="live-badge"><span class="dot"></span>CANLI</div>
+      <div class="viewers">👁 <span id="viewers">3</span> izleyici (2'si bot)</div>
+      <!-- Paint çöp adam. Kendi görselini koymak istersen SVG'yi silip şunu yaz:
+           <img src="canli.png" style="width:100%;display:block" alt=""> -->
+      <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" aria-label="Paint çöp adam">
+        <rect width="800" height="400" fill="#fff"/>
+        <path d="M0 330 Q200 322 400 334 T800 328" stroke="#3a3" stroke-width="6" fill="none"/>
+        <circle cx="390" cy="130" r="38" stroke="#000" stroke-width="5" fill="none"/>
+        <circle cx="377" cy="122" r="4"/><circle cx="403" cy="125" r="4"/>
+        <path d="M374 148 Q392 140 408 150" stroke="#000" stroke-width="4" fill="none"/>
+        <path d="M392 168 L388 260 M390 195 L330 235 M390 195 L455 175 M388 260 L345 328 M388 260 L432 330" stroke="#000" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <circle cx="690" cy="70" r="40" fill="#ffd400"/>
+        <text x="470" y="160" font-family="Comic Sans MS,cursive" font-size="22" fill="#e0141e">selam</text>
+        <text x="40" y="380" font-family="Comic Sans MS,cursive" font-size="18" fill="#666">çizim: paint, süre: 40 saniye</text>
+      </svg>
+      <div class="live-caption"><b>Şu an hiçbir şey olmuyor,</b> birazdan da olmayacak. Yayın akışı: belirsiz.</div>
+    </div>
+  </section>
+
+  <!-- GALERİ (kartlar script.js'den geliyor) -->
+  <section id="galeri">
+    <h2>Selim Dede Shitpost Galerisi</h2>
+    <div class="grid g3" id="gallery"></div>
+  </section>
+
+  <!-- OYUNLAR (8 slot, script.js'den geliyor) -->
+  <section id="oyunlar">
+    <h2>Oyunlar (8 Slot)</h2>
+    <div class="grid g4" id="games"></div>
+  </section>
+
+  <!-- İNCELEME -->
+  <section id="inceleme">
+    <h2>Sahte İnceleme</h2>
+    <div class="grid g2">
+      <div class="panel">
+        <div class="score">4000<small> / 10</small></div>
+        <p class="score-note">Editörün notu: Oyunu açtım, menü güzeldi.</p>
+        <dl>
+          <dt>Kaç Saat Sürer?</dt><dd>Bilmiyorum, menü müziğini dinleyip çıkıyorum.</dd>
+          <dt>Grafikler</dt><dd>Ekranda bir şeyler var.</dd>
+          <dt>Hikâye</dt><dd>Takla King bir eşiğe takılıyor. Sonrası spoiler.</dd>
+          <dt>Artıları</dt><dd>Kapat tuşu çalışıyor.</dd>
+          <dt>Eksileri</dt><dd>Kapat tuşuna geç bastım.</dd>
+        </dl>
+      </div>
+      <div class="panel">
+        <h3>Sistem Gereksinimleri</h3>
+        <ul class="req">
+          <li><b>İşlemci:</b> Var olması yeterli</li>
+          <li><b>Su:</b> En az 2 bardak soğuk su</li>
+          <li><b>Ortam:</b> Odanın fazla sıcak olmaması</li>
+          <li><b>Klavye:</b> W tuşunun çalışıyor olması (opsiyonel)</li>
+          <li><b>Moral:</b> Orta seviye</li>
+          <li><b>Önerilen:</b> Yanında Selim Dede</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- AYARLAR -->
+  <section id="ayarlar">
+    <h2>⚙️ Ayarlar</h2>
+    <div class="panel btns">
+      <button class="btn switch" id="ciddiyet"><i></i> Ciddiyeti Aç / Kapa (Çalışmıyor)</button>
+      <button class="btn red" id="kalite">Kaliteyi %4000 Yap</button>
+      <button class="btn" id="haber">Oyun Haberi Göster</button>
+      <button class="btn" id="takla">Takla At</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- KÜNYE -->
+<footer id="kunye">
+  <div class="wrap">
+    <h2>Künye</h2>
+    <table>
+      <tr><td>Genel Yayın Yönetmeni</td><td>Yine Ben</td></tr>
+      <tr><td>Takla Danışmanı</td><td>Selim Dede (Takla King)</td></tr>
+      <tr><td>Kıtalar Arası Muhabir</td><td>Tunç</td></tr>
+      <tr><td>Kulis &amp; Müzik Masası</td><td>Cem Saraç</td></tr>
+      <tr><td>Teknik Direktör (bozuk)</td><td>Cem Saraç</td></tr>
+      <tr><td>Oyun Haberleri Editörü</td><td>Kadro boş</td></tr>
+    </table>
+    <p class="disclaimer">Buradaki hiçbir bilgi gerçek değildir. Canlı Oyun Haber Platformu canlı değildir, oyun haberi yapmaz ve platform da sayılmaz.</p>
+  </div>
+</footer>
+
+<!-- SON DAKİKA ŞERİDİ -->
+<div class="ticker">
+  <div class="ticker-label">SON DAKİKA</div>
+  <div class="ticker-track" id="ticker"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
 </body>
 </html>

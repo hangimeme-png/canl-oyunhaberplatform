@@ -1,0 +1,38 @@
+1. Site Kimliği: "Canlı Oyun Haber Platformu" Ama Sıfır Oyun Haberi
+Konsept: İsmi "Canlı Oyun Haber Platformu" (oyundaki troll ismin) ama içerikte ciddi hiçbir oyun haberi, inceleme veya oynanış videosu yok. Tamamen makara ve shitpost üzerine kurulu.
+
+Sahte "CANLI" Kutusu: Üstte kocaman kıpkırmızı CANLI etiketi durur ama içinde yayın yerine Paint’te çizilmiş bir çöp adam ya da oyun içi saçma bir ekran görüntüsü olur. Altında "Şu an hiçbir şey olmuyor, birazdan da olmayacak" yazar.
+
+Alakasız "Son Dakika" Şeridi: Ekranın en altında kayan haber bandında "SON DAKİKA: Takla King az önce koridorda sol ayağını eşiğe taktı", "FLAŞ: Sunucu çay koymaya gitti, yayın askıda" gibi saçma başlıklar akar.
+
+Sahte İnceleme ve Sistem Gereksinimleri: "Kaç Saat Sürer?" kısmına "Bilmiyorum, menü müziğini dinleyip çıkıyorum"; sistem gereksinimlerine ise "En az 2 bardak soğuk su", "Odanın fazla sıcak olmaması" ve "W tuşunun çalışıyor olması (opsiyonel)" yazılır.
+
+İşlevsiz Ayarlar & Künye: "Ciddiyeti Aç / Kapa (Çalışmıyor)", "Kaliteyi %4000 Yap" gibi butonlar; sayfa altında da "Genel Yayın Yönetmeni: Yine Ben", "Takla Danışmanı: Selim Dede" ve "Buradaki hiçbir bilgi gerçek değildir" notu yer alır.
+
+2. Shitpost Fotoğraf Galerisi
+Sayfada senin ekleyeceğin Selim Dede shitpost fotoğraflarının sergilendiği bir galeri bulunur.
+
+Her fotoğrafın altında, görselle alakasız ama habermiş gibi yazılmış komik alt yazılar ve "son dakika" etiketleri yer alır.
+
+3. İlk Üç Oyun (Senin Kurduğun Kadro)
+Takla Bird (Flappy Bird): Kuş yerine Selim Dede’nin kafası (zıpladıkça takla atarak döner). Boruların üzerinde "Ciddiyet", "Mantık", "Gerçek Oyun Haberi" yazar; puan aldıkça ekranda "TAKLA!", "SELİM DEDE MODU" gibi yazılar çıkar.
+
+Selim Runner (Google Dinozor Oyunu): Yaşlı dinozor yerine Selim Dede koşar ve zıplayınca takla atar, eğilince yere yapışır. Kaktüsler kalır; havadan gelen uçan engellerde ise Rodinya, Cem Karaca ve Garbo Arius’un kafaları sürekli rastgele değişerek gelir. Sağ üstte HI yerine TAKLA sayacı yazar, yanınca "SELİM DEDE BELİNİ İNCİTTİ" çıkar.
+
+Takla Breaker (Tuğla Kırma): Alttaki hareketli çubukla ("Ciddiyet Çubuğu") sekip blokları kıran oyun. Top olarak dönen Takla King (Selim Dede) kafası kullanılır; kırılacak bloklarda Cem Karaca, Rodinya ve Garbo Arius’un suratları bulunur. Bonus olarak çoklu top, geniş çubuk veya ters kontrol gibi makara etkiler düşer; top düşünce "TAKLA BOŞA GİTTİ" yazar.
+
+4. Eklenen Beş Yeni Oyun / Araç
+Takla Snake (Yılan Oyunu): Başı Selim Dede olan yılan; yem olarak Cem, Rodinya ve Garbo kafalarını (veya "Klikbeyt", "Saçma Haber" ikonlarını) yedikçe arkasına ekip dizilir. Kendine veya duvara çarpınca "Kendi taklasına dolandı" yazar.
+
+Whac-A-Mole (Köstebek Vurmaca): Deliklerden rastgele hızlarda çıkan Cem, Rodinya, Garbo ve Selim Dede kafalarına tıklama oyunu. Arada çıkan "Gerçek Oyun Haberi" hedefine yanlışlıkla basılırsa "Ciddiyet Tespit Edildi" diyerek puan kırar.
+
+Takla Pong (Masa Tenisi): Solda Selim Dede, sağda yapay zeka (veya ikinci oyuncu) Cem Karaca; ortada dönen bir surat veya "Son Dakika" yazısı seker. Cem gol yediğinde "Lag vardı", "Mouse takıldı", "Ben zaten oynamıyordum" gibi bahaneler ekrana gelir.
+
+Suika Game (Kafa Birleştirme): Yukarıdan bırakılan küçük kafalar aynı suratla birleştikçe büyür; en son birleşmede ekran titrer ve devasa bir Takla King (Selim Dede) kafası belirir.
+
+"Takla King Ne Diyor?" (Sahte Kahin): Kullanıcının kutuya yazdığı soruya karşılık Selim Dede kafası ekranda takla atar ve "Kesin bilgi, yayalım", "Bunu Cem'e sor", "Yarın gel başla" gibi rastgele saçma cevaplar üretir.
+
+5. Pages Üzerinde Nasıl Çalışacak?
+Tüm bu yapı ağır oyun motorları (Unity vb.) olmadan, saf HTML / CSS / JavaScript ile tek bir index.html dosyası (ve yanına atacağın selim.png, rodinya.png, cem.png, garbo.png gibi görseller) üzerinden çalışır.
+
+Fotoğrafları klasöre attığın an oyunlar ve galeri bunları otomatik kullanır; kasmadan, beklemeden doğrudan tarayıcıda oynanır.
