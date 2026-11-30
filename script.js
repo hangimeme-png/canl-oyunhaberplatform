@@ -10,7 +10,7 @@ const GALERI = [
   { foto: "resimler/selimdedebizdeortam.jpg", etiket: "Son Dakika", baslik: "Cem Saraç sunucuyu yeniden başlattı, Selim Dede yeniden başlamadı", alt: "Teknik ekip olayı 'beklenen' olarak nitelendirdi." },
   { foto: "resimler/cembildiriyo.jpg", etiket: "Kulis",      baslik: "Cem Saraç kulisten bildirdi: Ortam gergin, çay soğuk", alt: "Yayın çay demlenene kadar askıya alındı." },
   { foto: "resimler/anlamsızsinirlirodinya.jpg", etiket: "Flaş",       baslik: "Tunç durumun kritik olduğunu bildirdi.", alt: "Cem Saraç'tan bir açıklama gelmedi." },
-  { foto: "resimler/dayyumcem.jpg", etiket: "Son Dakika",       baslik: "Cem Tuncu yine GeoGuess'da yendi.", alt: "Tunç intikam yemini etti." },
+  { foto: "resimler/dayyumcem.jpg", etiket: "Son Dakika",       baslik: "Cem,Tuncu yine GeoGuess'da yendi.", alt: "Tunç intikam yemini etti." },
 ];
 
 // Oyunlar: 8 slot. link'e oyunun adresini yaz (ör. "oyunlar/oyun1/index.html").
